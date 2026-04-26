@@ -48,7 +48,7 @@ My goal is to become a security-focused software engineer capable of building sc
 - 🌍 Building Secure Full Stack Projects
 - 📱 Developing Android Applications
 
----
+----
 
 ## 📌 Featured Projects
 
